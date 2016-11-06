@@ -6,7 +6,7 @@
 ####Clone the PTero Github repo
 The top-level repo contains submodules for each of the PTero services, common library code, and the perl SDK.
 > ```
-git clone https://github.com/genome/ptero.git
+git clone https://github.com/vectis/ptero.git
 cd ptero;
 ```
  
@@ -23,7 +23,7 @@ The VM is assigned the ip address `192.168.20.20` and the PTero services have be
 
 So to submit a workflow you would `POST` to `http://192.168.20.20:7000/v1/workflows`.
 
-You're now ready to run the tests, [here's how](https://github.com/genome/ptero/wiki/Running-Tests).  If you want to have the tests run automatically, specify `RUN_TESTS=1` when you run `vagrant up`.
+You're now ready to run the tests, [here's how](https://github.com/vectis/ptero/wiki/Running-Tests).  If you want to have the tests run automatically, specify `RUN_TESTS=1` when you run `vagrant up`.
 >```
 RUN_TESTS=1 vagrant up
 ```

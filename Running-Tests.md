@@ -5,7 +5,7 @@ Each repo is tested in isolation on [TravisCI](https://travis-ci.org).  To see h
 ```
  
 ###Manually running individual repo tests
-For the **python based repos** running the tests requires only that **`tox`** is installed.  This will have already been done if you followed [this guide](https://github.com/genome/ptero/wiki/Getting-Started), otherwise:
+For the **python based repos** running the tests requires only that **`tox`** is installed.  This will have already been done if you followed [this guide](https://github.com/vectis/ptero/wiki/Getting-Started), otherwise:
 >```
 pip install tox
 ``` 
