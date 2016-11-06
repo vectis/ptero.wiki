@@ -4,7 +4,7 @@
 > [Vagrant](http://www.vagrantup.com/downloads.html)
   
 ####Clone the PTero Github repo
-The top-level repo contains submodules for each of the PTero services, common library code, and the perl SDK.
+The top-level repo contains submodules for each of the PTero services and one for common library code.
 > ```
 git clone https://github.com/vectis/ptero.git
 cd ptero;
